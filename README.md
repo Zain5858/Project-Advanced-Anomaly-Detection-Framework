@@ -4,7 +4,7 @@
 **Project Team:**
 - **Student 1**: 20I-0821 , M Zain Ul Abideen
 - **Student 2**: 20I-0466 , Huzema Saif
-**Course**: Data Mining  
+-**Course**: Data Mining  
 
 ## Project Overview
 
@@ -33,7 +33,7 @@ Our framework demonstrates **excellent performance** on the NASA MSL dataset:
 ###  Key Achievements
 
 -  **Perfect Precision (1.0)**: Zero false positives - every detection is a true anomaly
--  **High Recall (0.72+)**: Successfully detects 72-85% of actual anomalies
+-  **High Recall (0.72)**: Successfully detects 72-85% of actual anomalies
 -  **Robust Performance**: Handles contaminated training data effectively
 -  **Scalable Architecture**: 538,539 parameters optimized for efficiency
 
@@ -149,7 +149,7 @@ Labels: (3000,)         # Binary labels for test set
 
 ##  Installation & Setup
 
-### Option 1: Google Colab (Recommended) ⭐
+### Option 1: Google Colab (Recommended) 
 
 **Perfect for**: Quick experimentation, GPU access, no local setup
 
@@ -211,7 +211,7 @@ scipy>=1.7.0
 
 ##  Usage Guide
 
-### Quick Start (5 minutes)
+### Quick Start 
 ```python
 # 1. Load the notebook
 # 2. Run all cells (Ctrl+F9 in Colab)
@@ -486,11 +486,11 @@ Our model identified these features as most critical for anomaly detection:
 
 | Rank | Feature | Error | Sensitivity |
 |------|---------|-------|-------------|
-| 1️⃣ | Feature 9 | 0.001018 | Highest anomaly indicator |
-| 2️⃣ | Feature 2 | 0.001001 | Strong anomaly signal |
-| 3️⃣ | Feature 0 | 0.000973 | High sensitivity |
-| 4️⃣ | Feature 5 | 0.000929 | Moderate-high sensitivity |
-| 5️⃣ | Feature 3 | 0.000900 | Moderate sensitivity |
+| 1️ | Feature 9 | 0.001018 | Highest anomaly indicator |
+| 2️ | Feature 2 | 0.001001 | Strong anomaly signal |
+| 3️ | Feature 0 | 0.000973 | High sensitivity |
+| 4️ | Feature 5 | 0.000929 | Moderate-high sensitivity |
+| 5️ | Feature 3 | 0.000900 | Moderate sensitivity |
 
 **Interpretation:**
 - These features show highest reconstruction errors for anomalies
